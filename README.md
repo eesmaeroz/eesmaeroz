@@ -6,7 +6,7 @@ I love turning ideas into working products — from **Flutter** mobile apps to *
 - 📱 Building cross-platform mobile apps with **Flutter & Firebase**
 - 🤖 Working on **computer vision, NLP and LLM-based** applications with **Python**
 - 🚗 Currently developing an **autonomous vehicle** on NVIDIA Jetson
-- 🔐 Exploring **cybersecurity**: accepted into Doğuş Teknoloji's *Geleceğe Giriş 2026* program
+- 🔐 Working in **cybersecurity** as an intern at **Doğuş Teknoloji** (*Geleceğe Giriş 2026* program)
 
 ## 🛠️ Tech Stack
 
@@ -61,10 +61,18 @@ HTML cleaning, spell correction (rapidfuzz, symspellpy), multi-word term preserv
 
 ## 💼 Experience
 
+**Cybersecurity Intern @ Doğuş Teknoloji** · *Dec 2026 – present*
+- Part-time internship in the *Geleceğe Giriş 2026* program
+
 **Software Intern @ SolidICT** · *Jul – Aug 2026*
 - Built an **MCP server** connecting Claude to the company's project management tool, in both Python (FastMCP) and Java (Spring AI), with 11 task-management tools
 - Developed **EchoGuard**, a Streamlit dashboard for call-center audio processing (DeepFilterNet3, Silero VAD, DTLN)
 - Fixed backend bugs in a Java Spring Boot service
+
+## 🎓 Certificates
+- **Yapay Zeka ve Teknoloji Akademisi (YZTA)**: Artificial Intelligence Training Program (2026)
+- **Google**: Project Management Professional Certificate (2026)
+- **AWS Cloud Clubs**: Generative AI Bootcamp (2026)
 
 ## 🧩 Other Projects
 - **[CodePass](https://github.com/eesmaeroz/CodePassMvc)**: ASP.NET MVC ticketing system using Strategy, Observer, Factory and Decorator patterns
@@ -72,7 +80,9 @@ HTML cleaning, spell correction (rapidfuzz, symspellpy), multi-word term preserv
 
 ## 📫 Let's Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-4ADE80?style=flat&logo=githubpages&logoColor=black)](https://eesmaeroz.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/esma-eröz-481a47296)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@eesmaeroz)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:eesmaeroz@gmail.com)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eesmaeroz&show_icons=true&theme=github_dark&hide_border=true)
