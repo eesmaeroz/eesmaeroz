@@ -81,7 +81,7 @@ HTML cleaning, spell correction (rapidfuzz, symspellpy), multi-word term preserv
 ## 📫 Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-4ADE80?style=flat&logo=githubpages&logoColor=black)](https://eesmaeroz.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/esma-eröz-481a47296)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/esmaeroz)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@eesmaeroz)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:eesmaeroz@gmail.com)
 
